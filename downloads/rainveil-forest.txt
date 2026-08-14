@@ -1,0 +1,7 @@
+Rainveil Forest - LumaCraft Expo demo shader package
+
+Recommended scene: forests, farms, villages, low-to-mid range devices.
+Install: place the shader zip in .minecraft/shaderpacks, then select it in the video shader menu.
+Suggested settings: bloom 50%, reflections medium, shadow distance 8 chunks.
+
+This demo download contains installation notes for the showcase site.

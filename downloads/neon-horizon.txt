@@ -1,0 +1,7 @@
+Neon Horizon - LumaCraft Expo demo shader package
+
+Recommended scene: rainy cities, futuristic builds, night screenshots.
+Install: place the shader zip in .minecraft/shaderpacks, then select it in the video shader menu.
+Suggested settings: bloom 90%, reflections ultra, shadow distance 12 chunks.
+
+This demo download contains installation notes for the showcase site.

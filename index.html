@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MC Nexus — 探索 Minecraft 模组、整合包、光影与资源包。" />
+    <title>MC Nexus — Minecraft 资源中心</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="launch-active">
+    <section class="launch-screen" id="launchScreen" aria-labelledby="launchTitle">
+      <div class="launch-atmosphere" aria-hidden="true"></div>
+      <div class="launch-content">
+        <div class="launch-brand"><img src="assets/img/lumina-realm.png" alt="" /><span>MC <strong>NEXUS</strong></span></div>
+        <p class="launch-eyebrow">Minecraft Resource Network</p>
+        <h1 id="launchTitle">Your next world<br />starts here.</h1>
+        <p class="launch-copy">模组、整合包、光影与资源包，已经准备就绪。</p>
+        <button class="launch-button" id="enterSite" type="button">I'M READY</button>
+        <p class="launch-hint">点击进入资源中心</p>
+      </div>
+    </section>
+
+    <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header" inert aria-hidden="true">
+      <a class="brand" href="#top" aria-label="MC Nexus 首页">
+        <img src="assets/img/lumina-realm.png" alt="" />
+        <span>MC <strong>NEXUS</strong></span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a class="active" href="#discover">发现</a>
+        <a href="#mods">模组</a>
+        <a href="#modpacks">整合包</a>
+        <a href="#shaders">光影</a>
+        <a href="#resource-packs">资源包</a>
+      </nav>
+      <div class="header-actions">
+        <button class="nav-search" type="button" data-focus-search aria-label="定位到搜索框">搜索</button>
+        <a class="github-link" href="https://github.com/modrinth" target="_blank" rel="noreferrer">GitHub</a>
+        <button class="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false">菜单</button>
+      </div>
+    </header>
+
+    <main id="top" inert aria-hidden="true">
+      <section class="hero" id="discover">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Powered by the Minecraft community</p>
+          <h1>发现你的下一个<br /><em>Minecraft</em> 世界</h1>
+          <p class="hero-lead">从社区中探索精选模组、整合包、光影和资源包，让每一次冒险都与众不同。</p>
+          <form class="hero-search" role="search">
+            <label class="sr-only" for="heroSearch">搜索资源</label>
+            <input id="heroSearch" type="search" placeholder="搜索模组、整合包、光影……" autocomplete="off" />
+            <button type="submit">探索资源 <span aria-hidden="true">→</span></button>
+          </form>
+          <div class="trending-searches" aria-label="热门搜索">
+            <span>热门：</span>
+            <button type="button">Create</button><button type="button">Sodium</button><button type="button">Iris</button><button type="button">Better MC</button>
+          </div>
+          <div class="hero-stats">
+            <div><strong>48K+</strong><span>社区资源</span></div>
+            <div><strong>1.2B</strong><span>累计下载</span></div>
+            <div><strong>Daily</strong><span>每日更新</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="精选资源预览">
+          <article class="spotlight-card" data-open="create">
+            <div class="spotlight-image"><img src="assets/img/lumina-realm.png" alt="Create 模组的明亮机械世界" /></div>
+            <div class="spotlight-body">
+              <span class="pill">本周精选</span>
+              <h2>Create</h2>
+              <p>让机械拥有生命，让创造不受边界。</p>
+              <div class="spotlight-meta"><span>技术</span><span>80M+ 下载</span><span>1.21.1</span></div>
+            </div>
+          </article>
+          <div class="floating-card floating-a"><span>性能首选</span><strong>Sodium</strong><small>流畅提升 · Fabric</small></div>
+          <div class="floating-card floating-b"><img src="assets/img/aurora-skies.png" alt="Aurora 光影" /><div><span>今日热门</span><strong>Aurora Skies</strong></div></div>
+        </div>
+      </section>
+
+      <section class="quick-categories" aria-label="资源分类">
+        <button class="category-card active" data-scroll-target="resource-hub"><span class="category-index">01</span><strong>资源总览</strong><small>四大分类一页浏览</small></button>
+        <button class="category-card" data-scroll-target="mods"><span class="category-index">02</span><strong>模组 Mods</strong><small>改变游戏玩法</small></button>
+        <button class="category-card" data-scroll-target="modpacks"><span class="category-index">03</span><strong>整合包</strong><small>一站式新体验</small></button>
+        <button class="category-card" data-scroll-target="shaders"><span class="category-index">04</span><strong>光影 Shaders</strong><small>重塑光与世界</small></button>
+        <button class="category-card" data-scroll-target="resource-packs"><span class="category-index">05</span><strong>资源包</strong><small>焕新视觉风格</small></button>
+      </section>
+
+      <section class="resource-hub" id="resource-hub" aria-label="Minecraft 资源总览">
+        <section class="search-results-section" id="search-results" hidden>
+          <div class="section-heading">
+            <div><p class="eyebrow"><span></span> Search results</p><h2 id="search-results-title">搜索结果</h2><p>在全部 Modrinth 资源中查找匹配项目。</p></div>
+            <button class="search-close" type="button" data-close-search>关闭搜索结果</button>
+          </div>
+          <div class="resource-status" id="searchStatus" role="status" aria-live="polite"></div>
+          <div class="resource-grid" id="searchGrid"></div>
+          <div class="empty-state" id="searchEmpty" hidden><strong>没有找到匹配的资源</strong><p>换个关键词再试试。</p></div>
+          <div class="load-more-wrap"><button class="load-more" data-load-search type="button" hidden>加载更多搜索结果 <span aria-hidden="true">↓</span></button></div>
+        </section>
+
+        <section class="resource-section type-section" id="mods" data-resource-section="mod">
+          <div class="section-heading"><div><p class="eyebrow"><span></span> Popular mods</p><h2>热门模组</h2><p>性能优化、科技自动化与玩法扩展。</p></div><span class="section-count" data-count="mod">正在载入</span></div>
+          <div class="resource-status" data-status="mod" role="status" aria-live="polite"></div>
+          <div class="resource-grid" data-grid="mod"></div>
+          <div class="load-more-wrap"><button class="load-more" data-load-type="mod" type="button" hidden>查看更多模组 <span aria-hidden="true">↓</span></button></div>
+        </section>
+
+        <section class="resource-section type-section" id="modpacks" data-resource-section="modpack">
+          <div class="section-heading"><div><p class="eyebrow"><span></span> Curated modpacks</p><h2>精选整合包</h2><p>开箱即玩的完整冒险与生存体验。</p></div><span class="section-count" data-count="modpack">正在载入</span></div>
+          <div class="resource-status" data-status="modpack" role="status" aria-live="polite"></div>
+          <div class="resource-grid" data-grid="modpack"></div>
+          <div class="load-more-wrap"><button class="load-more" data-load-type="modpack" type="button" hidden>查看更多整合包 <span aria-hidden="true">↓</span></button></div>
+        </section>
+
+        <section class="resource-section type-section" id="shaders" data-resource-section="shader">
+          <div class="section-heading"><div><p class="eyebrow"><span></span> Popular shaders</p><h2>热门光影</h2><p>用不同的光线、云层与水面重塑世界。</p></div><span class="section-count" data-count="shader">正在载入</span></div>
+          <div class="resource-status" data-status="shader" role="status" aria-live="polite"></div>
+          <div class="resource-grid" data-grid="shader"></div>
+          <div class="load-more-wrap"><button class="load-more" data-load-type="shader" type="button" hidden>查看更多光影 <span aria-hidden="true">↓</span></button></div>
+        </section>
+
+        <section class="resource-section type-section" id="resource-packs" data-resource-section="resourcepack">
+          <div class="section-heading"><div><p class="eyebrow"><span></span> Resource packs</p><h2>精选资源包</h2><p>从忠于原版到全新主题，焕新方块世界。</p></div><span class="section-count" data-count="resourcepack">正在载入</span></div>
+          <div class="resource-status" data-status="resourcepack" role="status" aria-live="polite"></div>
+          <div class="resource-grid" data-grid="resourcepack"></div>
+          <div class="load-more-wrap"><button class="load-more" data-load-type="resourcepack" type="button" hidden>查看更多资源包 <span aria-hidden="true">↓</span></button></div>
+        </section>
+      </section>
+
+      <section class="editorial-section" id="modpack-feature">
+        <div class="editorial-image"><img src="assets/img/ember-depths.png" alt="深入地下熔岩世界的整合包场景" /></div>
+        <div class="editorial-copy">
+          <p class="eyebrow"><span></span> Curated collection</p>
+          <h2>为你的下一场冒险<br />准备好一切</h2>
+          <p>从科技自动化到魔法探索，我们把相互兼容的优质内容组合在一起。无需反复排查，只需选择、安装，然后进入世界。</p>
+          <div class="editorial-list"><div><strong>200+</strong><span>精心挑选的模组</span></div><div><strong>1-Click</strong><span>快速安装体验</span></div></div>
+          <button class="text-link" type="button" data-scroll-type="modpack">探索整合包 <span>→</span></button>
+        </div>
+      </section>
+
+      <section class="split-section" id="visual-feature">
+        <div class="section-heading compact"><div><p class="eyebrow"><span></span> Visual worlds</p><h2>改变你所看见的世界</h2></div><button class="text-link" type="button" data-scroll-type="shader">查看全部光影 <span>→</span></button></div>
+        <div class="feature-panels">
+          <article class="feature-panel large" data-open="aurora"><img src="assets/img/aurora-skies.png" alt="极光夜空光影" /><div><span>光影 · 电影感</span><h3>Aurora Skies</h3><p>柔和的极光、深邃夜空与清澈水面。</p></div></article>
+          <article class="feature-panel" data-open="barebones"><img src="assets/img/rainveil-forest.png" alt="清新森林资源包" /><div><span>资源包 · 16x</span><h3>Bare Bones</h3><p>清爽、明快、忠于原版。</p></div></article>
+        </div>
+      </section>
+
+    </main>
+
+    <footer inert aria-hidden="true">
+      <div class="footer-brand"><a class="brand" href="#top"><img src="assets/img/lumina-realm.png" alt="" /><span>MC <strong>NEXUS</strong></span></a><p>更简单地发现更好的 Minecraft 资源。</p></div>
+      <div><strong>探索</strong><a href="#mods">热门资源</a><a href="#modpacks">整合包</a><a href="#shaders">光影</a></div>
+      <div><strong>资源</strong><a href="https://docs.modrinth.com/api/" target="_blank" rel="noreferrer">Modrinth API</a><a href="#top">安装指南</a><a href="#top">关于本站</a></div>
+      <p class="copyright">© 2026 MC Nexus · 非 Minecraft 官方产品</p>
+    </footer>
+
+    <dialog class="resource-dialog" id="resourceDialog">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="关闭详情">关闭</button>
+      <div id="dialogContent"></div>
+    </dialog>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+Lumina Realm - LumaCraft Expo demo shader package
+
+Recommended scene: survival bases, mountains, rivers, daytime exploration.
+Install: place the shader zip in .minecraft/shaderpacks, then select it in the video shader menu.
+Suggested settings: bloom 45%, clouds high, water reflections high.
+
+This demo download contains installation notes for the showcase site.

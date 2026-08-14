@@ -1,0 +1,7 @@
+Aurora Skies - LumaCraft Expo demo shader package
+
+Recommended scene: large lakes, snowy mountains, open plains.
+Install: place the shader zip in .minecraft/shaderpacks, then select it in the video shader menu.
+Suggested settings: bloom 75%, reflections high, volumetric fog medium.
+
+This demo download contains installation notes for the showcase site.

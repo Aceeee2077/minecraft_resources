@@ -1,0 +1,7 @@
+Ember Depths - LumaCraft Expo demo shader package
+
+Recommended scene: caves, lava lakes, Nether-style builds.
+Install: place the shader zip in .minecraft/shaderpacks, then select it in the video shader menu.
+Suggested settings: bloom 65%, fog high, reflections medium.
+
+This demo download contains installation notes for the showcase site.
